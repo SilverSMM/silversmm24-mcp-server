@@ -1,0 +1,1 @@
+{"compatibility_date":"2026-12-01","main":"worker.js","name":"silversmm24-mcp","routes":[{"pattern":"silversmm24.com/mcp","zone_name":"silversmm24.com"},{"pattern":"silversmm24.com/mcp/*","zone_name":"silversmm24.com"}],"workers_dev":true}

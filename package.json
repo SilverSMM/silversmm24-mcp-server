@@ -1,0 +1,1 @@
+{"devDependencies":{"wrangler":"^4.0.0"},"name":"silversmm24-mcp","private":true,"scripts":{"deploy":"wrangler deploy"},"version":"1.0.0"}
