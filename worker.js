@@ -221,7 +221,7 @@ async function handle(request) {
     // before the MCP handler; Glama checks /mcp/.well-known/glama.json.
     const glamaDoc = {
       $schema: "https://glama.ai/mcp/schemas/connector.json",
-      claim: "glama_claim_F_5pBuyL00KT1LuBqxiyR9wfI0Fp6xxU",
+      claim: "glama_claim_F_5pBuyLO0KT1LuBqxiyR9wfI0Fp6xxU",
     };
     const discoveryDocs = {
       "/.well-known/glama.json": glamaDoc,
