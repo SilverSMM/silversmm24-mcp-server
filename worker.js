@@ -217,7 +217,15 @@ async function handle(request) {
       url: "https://silversmm24.com/mcp/server-card",
       representativeQueries: ["SMM panel Myanmar", "buy TikTok followers Myanmar", "Telegram members Myanmar", "Facebook followers Myanmar", "SMM reseller API Myanmar"],
     }] };
+    // Glama ownership claim (public token, no auth). Must be handled
+    // before the MCP handler; Glama checks /mcp/.well-known/glama.json.
+    const glamaDoc = {
+      $schema: "https://glama.ai/mcp/schemas/connector.json",
+      claim: "glama_claim_F_5pBuyL00KT1LuBqxiyR9wfI0Fp6xxU",
+    };
     const discoveryDocs = {
+      "/.well-known/glama.json": glamaDoc,
+      "/mcp/.well-known/glama.json": glamaDoc,
       "/.well-known/ai-catalog.json": catalogDoc,
       "/.well-known/ard.json": ardDoc,
       "/.well-known/mcp.json": {
