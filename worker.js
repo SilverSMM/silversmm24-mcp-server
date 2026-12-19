@@ -6,7 +6,7 @@
 // No account, balance, order-placement, database, or secret access.
 // Single file, no dependencies. Faithful port of mcp/index.php (PHP).
 
-const SERVER_INFO = { name: "silversmm24", title: "SilverSMM24 SMM Panel Myanmar", version: "1.0.0" };
+const SERVER_INFO = { name: "silversmm24", title: "SilverSMM24 SMM Panel Myanmar", version: "1.0.1" };
 const SUPPORTED_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 
 const SERVICES = [
@@ -71,7 +71,7 @@ function serverCard() {
   return {
     $schema: "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
     name: "com.silversmm24/smm-panel",
-    version: "1.0.0",
+    version: "1.0.1",
     title: "SilverSMM24 SMM Panel Myanmar",
     description: "Read-only info: SMM services, prices, payments and support for Myanmar.",
     websiteUrl: "https://silversmm24.com/",
@@ -229,7 +229,7 @@ async function handle(request) {
       "/.well-known/ai-catalog.json": catalogDoc,
       "/.well-known/ard.json": ardDoc,
       "/.well-known/mcp.json": {
-        version: "1.0.0",
+        version: "1.0.1",
         protocolVersion: "2025-06-18",
         serverInfo: SERVER_INFO,
         transport: { type: "streamable-http", url: "https://silversmm24.com/mcp/" },
