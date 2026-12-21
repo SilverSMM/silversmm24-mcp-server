@@ -1,5 +1,7 @@
 # SilverSMM24 SMM Panel Myanmar
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/silversmm-silversmm24-mcp-server-8yafk2?v=f9e98924983710d745109d68306a40c4)](https://m8ven.ai/mcp/silversmm-silversmm24-mcp-server-8yafk2?s=readme)
+
 [![mcptry](https://mcptry.com/badge/com.silversmm24/smm-panel)](https://mcptry.com/servers/com.silversmm24/smm-panel)
 
 Read-only MCP server for SilverSMM24 (https://silversmm24.com), Myanmar's SMM panel for Telegram, TikTok, Facebook, YouTube, Instagram, Roblox and Canva growth services.
